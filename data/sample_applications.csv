@@ -1,0 +1,6 @@
+customer_id,email,birth_date,loan_amount,city
+3101,dewi.lestari@mail.co.id,1993-08-21,5.500.000,Medan
+3102,RIZKY@MAIL.CO.ID,21/08/1993,-75000,medan
+3102,rizky@mail,1993-14-35,3000000,Makassar
+,agus.halim@mail.co.id,,2000000,Denpasar
+3104,,2004-06-01,888888888,MKS

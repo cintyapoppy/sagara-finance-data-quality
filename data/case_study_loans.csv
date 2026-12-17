@@ -1,0 +1,56 @@
+customer_id,loan_id,full_name,gender,email,phone_number,nik,birth_date,registration_date,city,loan_status,loan_amount,application_date,channel
+3001,LN00001,Adi Santoso,M,adi.santoso@mail.co.id,081283197857,1275020501850001,1985-01-05,2022-05-23,Medan,Disbursed,1300000,2022-07-24,App
+3002,LN00002,Fikri Rahmawati,M,fikri.rahmawati@mail.co.id,081239587039,3174080212830002,1983-12-02,2023-07-13,Jakarta,Disbursed,650000,2024-02-22,App
+3003,LN00003,Laras Santoso,F,laras.santoso@mail.co.id,081222448136,3578076808840003,1984-08-28,2022-12-11,Surabaya,Disbursed,9300000,2023-02-11,Partner
+3004,LN00004,Yuni Saputra,F,yuni.saputra@mail.co.id,081220576383,1671096001990004,1999-01-20,2022-05-08,Palembang,Disbursed,9750000,2022-11-27,Partner
+3004,LN00051,yuni saputra,F,YUNI.SAPUTRA@MAIL.CO.ID,081220576383,1671096001990004,1999-01-20,2022-05-08,palembang,Disbursed,9750000,2022-11-28,Partner
+3005,LN00005,Teguh Hidayat,M,teguh.hidayat@mail.co.id,081241244663,3174022203850005,1985-03-22,2022-10-24,Jakarta,Disbursed,12100000,2022-12-13,App
+3006,LN00006,Hafiz Halim,M,hafiz.halim@mail.co.id,081281691040,1275042312860006,1986-12-23,2022-03-15,Medan,Disbursed,10200000,2022-06-20,App
+3007,LN00007,Raka Wibisono,M,raka.wibisono@mailco,081263843426,3174051004850007,1985-04-10,2022-02-02,Jakarta,Disbursed,8550000,2022-07-23,App
+3008,LN00008,Mega Wijayanti,F,mega.wijayanti@mail.co.id,081285345555,3578095811860008,1986-11-18,2022-05-23,Surabaya,Disbursed,11450000,2022-10-06,Partner
+3009,LN00009,Laras Rahmawati,F,laras.rahmawati@mail.co.id,081216323852,3578024911970009,1997-11-09,2023-05-21,Surabaya,Disbursed,4550000,2023-07-16,Web
+3010,LN00010,Irfan Siregar,M,irfan.siregar@mail.co.id,,1671022609980010,1998-09-26,2022-09-15,Palembang,Disbursed,14200000,2023-07-05,App
+3011,LN00011,Citra Setiawan,F,citra.setiawan@mail.co.id,081245351479,5171094402820011,1982-02-04,2023-04-10,Denpasar,Disbursed,13450000,2023-04-21,App
+3012,LN00012,Siti Permana,F,siti.permana@mail.co.id,081281182864,,1991-10-10,2022-06-15,Surabaya,Disbursed,13000000,2023-03-28,App
+3013,LN00013,Hafiz Setiawan,M,hafiz.setiawan@mail.co.id,081220570592,1275020708770013,1977-08-07,2022-09-04,Medan,Disbursed,2250000,2023-07-01,Partner
+3014,LN00014,Dimas Maharani,M,dimas.maharani@mail.co.id,081238427073,3578092111860014,1986-11-21,2023-06-25,Surabaya,Disbursed,5600000,2024-02-06,App
+3015,LN00015,Tiara Halim,F,tiara.halim@mail.co.id,081243273328,1671046003980015,1998-02-29,2023-04-08,Palembang,Disbursed,1000000,2023-06-18,Partner
+3016,LN00016,Naufal Rahmawati,M,naufal.rahmawati@mail.co.id,081219046318,3174010903780016,1978-03-09,2022-03-02,Jakarta,Reversed,750000,2022-07-07,Partner
+3017,LN00017,Gilang Maharani,M,gilang.maharani@mail.co.id,081242614537,1275081003990017,1999-03-10,2022-05-16,Medan,Disbursed,5350000,2023-01-23,App
+3018,LN00018,Raka Tanjung,M,raka.tanjung@mail.co.id,081217270733,3374023112930018,1993-12-31,2023-02-25,Semarang,Disbursed,9150000,2031-07-15,App
+3019,LN00019,Fikri Permana,M,fikri.permana@mail.co.id,081247385696,1671081504810019,1981-04-15,2023-03-09,Palembang,Disbursed,2400000,2023-06-20,Web
+3020,LN00020,Adi Pratama,M,adi.pratama@mail.co.id,081275181648,3273080808850020,1985-08-08,2022-06-20,Bandung,Disbursed,-250000,2023-01-24,App
+3021,LN00021,Irfan Pratama,M,irfan.pratama.mail.co.id,081266775103,5171092411860021,1986-11-24,2023-04-11,Denpasar,Disbursed,12950000,2023-09-14,App
+3022,LN00022,Gilang Permana,M,gilang.permana@mail.co.id,081217672593,3174012804990022,1999-04-28,2022-03-04,Jakarta,Disbursed,13350000,2022-08-21,Partner
+3023,LN00023,Adi Hidayat,M,adi.hidayat@mail.co.id,+62 812-3300-1023,3578022701780023,1978-01-27,2022-03-11,Surabaya,Pending,6800000,2022-07-19,Partner
+3024,LN00024,Naufal Hidayat,M,naufal.hidayat@mail.co.id,081237415205,5171061406980024,1998-06-14,2022-11-20,Denpasar,Disbursed,10600000,2023-04-12,App
+3025,LN00025,Nadia Wibisono,F,nadia.wibisono@mail.co.id,081223419256,3273024206750025,1900-01-01,2023-04-15,Bandung,Disbursed,13450000,2024-02-07,App
+3026,LN00026,Hafiz Hidayat,M,hafiz.hidayat@mail.co.id,081268812137,1275093007910026,1991-07-30,2022-10-19,Medan,Disbursed,14000000,2023-01-17,App
+3027,LN00027,Tiara Kusuma,F,tiara.kusuma@mail.co.id,081284252420,3578035211860027,1986-11-12,2022-04-29,SBY,Disbursed,5850000,2022-07-02,App
+3028,LN00028,Raka Santoso,M,raka.santoso@mail.co.id,081295132217,1671070704860028,1986-04-07,2022-02-22,Palembang,Cancelled,1200000,2022-04-20,App
+3029,LN00029,Yuni Lestari,F,yuni.lestari@mail.co.id,081267403166,7371094104820029,1982-04-01,2023-03-29,Makassar,Disbursed,2400000,2024-01-15,App
+3030,LN00030,Rizky Halim,M,rizky.halim@mail.co.id,081251373735,3578061204940030,1994-04-12,2022-05-11,jakarta,Disbursed,1500000,2022-06-11,App
+3031,LN00031,Raka Rahmawati,M,raka.rahmawati@mail.co.id,081293303777,3273031211900031,1990-11-12,2023-07-28,Bandung,Pending,6550000,2024-03-02,App
+3032,LN00032,Dimas Wibisono,M,dimas.wibisono@mail.co.id,081224508349,5171071702860032,1986-02-17,2022-10-01,Denpasar,Disbursed,12500000,2022-12-31,App
+3033,LN00033,Rizky Wijayanti,M,rizky.wijayanti@mail.co.id,081213176186,3374040909880033,1988-09-09,2022-08-22,Jkt,Disbursed,7600000,2022-12-24,App
+3034,LN00034,Laras Siregar,F,laras.siregar@mail.co.id,081233966966,3374056803760034,1976-03-28,2022-04-29,Semarang,Disbursed,11600000,2022-09-19,App
+3035,LN00035,Mega Kusuma,F,mega.kusuma@mail.co.id,081268526649,5171015207830035,1983-07-12,2022-09-18,Denpasar,Disbursed,14250000,2022-10-20,App
+3036,LN00036,Mega Hidayat,F,mega.hidayat@mail.co.id,081278064830,5171015207830035,1989-01-30,2022-05-08,Semarang,Disbursed,8850000,2022-10-18,Web
+3037,LN00037,Putri Lestari,F,putri.lestari@mail.co.id,081292613013,1275055011930037,1993-11-10,2023-01-24,Medan,Disbursed,500000,2023-05-03,App
+3038,LN00038,Fitri Tanjung,F,fitri.tanjung@mail.co.id,081238682516,3374095011950038,1995-11-10,2023-03-29,Semarang,Disbursed,4800000,2023-11-20,App
+3039,LN00039,Putri Wibisono,F,putri.wibisono@mail.co.id,081236726767,3273035507850039,1985-11-03,2022-11-14,Bandung,Disbursed,6750000,2023-03-19,Web
+3040,LN00040,Kevin Tanjung,M,kevin.tanjung@mail.co.id,081242747037,1275032303920040,1992-03-23,2023-05-22,Medan,Disbursed,600000,2023-12-22,App
+3041,LN00041,Fitri Nugraha,M,fitri.nugraha@mail.co.id,081226288475,1671084204770041,1977-04-02,2023-07-25,Palembang,Disbursed,12350000,2023-12-09,Partner
+3042,LN00042,Yuni Wijayanti,F,yuni.wijayanti@mail.co.id,081273709724,5171087007990042,1999-07-30,2023-04-02,Denpasar,Disbursed,6800000,2023-07-02,App
+3043,LN00043,  Siti   Rahmawati ,F,siti.rahmawati@mail.co.id,081241473195,7371056409940043,1994-09-24,2022-03-21,Makassar,Disbursed,14300000,2022-08-24,App
+3044,LN00044,Dimas Rahmawati,M,dimas.rahmawati@mail.co.id,081265682626,5171070811810044,1981-11-08,2022-08-08,Denpasar,Disbursed,12400000,2022-09-19,Web
+3045,LN00045,Fikri Tanjung,M,fikri.tanjung@mail.co.id,081274019136,5171011711750045,1975-11-17,2023-08-13,Denpasar,Cancelled,18500000,2024-03-04,Web
+3046,LN00046,Putri Rahmawati,F,putri.rahmawati@mail.co.id,081275181765,1671014411840046,1984-11-04,2022-10-07,Palembang,Disbursed,10850000,2023-05-28,App
+3047,LN00047,Dinda Pratama,F,dinda.pratama@mail.co.id,081228213276,5171086003760047,1976-03-20,2022-09-14,Denpasar,Disbursed,7150000,2021-03-02,Web
+3048,LN00048,Fitri Wijayanti,F,fitri.wijayanti@mail.co.id,081266581473,3374056002900048,1990-02-20,2023-01-24,Semarang,Disbursed,12500000,2023-06-25,App
+3049,LN00049,Hafiz Rahmawati,M,hafiz.rahmawati@mail.co.id,081236757737,3273012110760049,1976-10-21,2022-02-01,Bandung,Disbursed,75000000,2022-06-17,App
+3050,LN00050,Salsa Permana,F,salsa.permana@mail.co.id,081291321540,1671027006860050,1986-06-30,2023-01-13,Palembang,Disbursed,4650000,2023-04-18,App
+9001,LNT0001,QA Test User 1,,qa1@sagara.internal,,,,2023-06-01,Jakarta,Disbursed,1000,2024-02-01,Internal
+9002,LNT0002,QA Test User 2,,qa2@sagara.internal,,,,2023-06-01,Jakarta,Disbursed,1000,2024-02-01,Internal
+9003,LNT0003,QA Test User 3,,qa3@sagara.internal,,,,2023-06-01,Jakarta,Disbursed,1000,2024-02-01,Internal
+9004,LNT0004,QA Test User 4,,qa4@sagara.internal,,,,2023-06-01,Jakarta,Disbursed,1000,2024-02-01,Internal
